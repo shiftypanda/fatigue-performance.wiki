@@ -26,5 +26,5 @@ Status - development not yet started
 6. question - system for delivering basic questions and gathering responses
 Status - Under development
 
-7. rota - tracking system for rota used by participants, allowing defined shift patterns, rota patterns and acutal shift start and finish times
+7. [Rota](https://github.com/shiftypanda/fatigue-performance/wiki/Rota-app) - tracking system for rota used by participants, allowing defined shift patterns, rota patterns and acutal shift start and finish times
 Status - under development
